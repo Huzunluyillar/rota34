@@ -1,0 +1,8 @@
+build/
+out/
+voices/
+web/node_modules/
+web/timeline.json
+web/fx.json
+tools/sherpa-onnx-whisper-small/
+__pycache__/
